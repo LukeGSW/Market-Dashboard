@@ -1,126 +1,126 @@
 {
     "VIXY": {
-        "prevClose": 21.47,
-        "stdDev": 0.9224920084222847
+        "prevClose": 20.23,
+        "stdDev": 0.86929546330058
     },
     "SPY": {
-        "prevClose": 728.32,
-        "stdDev": 8.517376062054403
+        "prevClose": 732.92,
+        "stdDev": 8.57079558987438
     },
     "QQQ": {
-        "prevClose": 650.99,
-        "stdDev": 11.094821294110828
+        "prevClose": 658.15,
+        "stdDev": 11.216352943203878
     },
     "DIA": {
-        "prevClose": 507.6,
-        "stdDev": 5.910285881537841
+        "prevClose": 507.43,
+        "stdDev": 5.907900858694768
     },
     "IWM": {
-        "prevClose": 273.79,
-        "stdDev": 4.117668865598085
+        "prevClose": 273.6,
+        "stdDev": 4.114504060998046
     },
     "DAX": {
-        "prevClose": 43.201,
-        "stdDev": 0.5808093725077331
+        "prevClose": 42.855,
+        "stdDev": 0.5760983857854994
     },
     "VT": {
-        "prevClose": 150.18,
-        "stdDev": 1.9416309155214853
+        "prevClose": 150.92,
+        "stdDev": 1.9510141773243364
     },
     "EEM": {
-        "prevClose": 58.1,
-        "stdDev": 0.9976483737055936
+        "prevClose": 59.76,
+        "stdDev": 1.0262927581684076
     },
     "AAPL": {
-        "prevClose": 358.54,
-        "stdDev": 9.99176988673505
+        "prevClose": 354.0,
+        "stdDev": 9.86492278302401
     },
     "NVDA": {
-        "prevClose": 150.49,
-        "stdDev": 5.60653073930715
+        "prevClose": 152.55,
+        "stdDev": 5.682915737546869
     },
     "PG": {
-        "prevClose": 172.86,
-        "stdDev": 2.4931830767607757
+        "prevClose": 172.96,
+        "stdDev": 2.3363052097855554
     },
     "WMT": {
-        "prevClose": 133.13,
-        "stdDev": 2.1940952768532
+        "prevClose": 130.03,
+        "stdDev": 2.1431206337656694
     },
     "AEM": {
-        "prevClose": 173.3,
-        "stdDev": 5.32629461939489
+        "prevClose": 169.95,
+        "stdDev": 5.209373409912841
     },
     "AMAT": {
-        "prevClose": 322.04,
-        "stdDev": 9.800087885756527
+        "prevClose": 331.63,
+        "stdDev": 10.091874429287756
     },
     "XLK": {
-        "prevClose": 160.15,
-        "stdDev": 2.633979247796124
+        "prevClose": 161.85,
+        "stdDev": 2.66182230365036
     },
     "XLV": {
-        "prevClose": 184.2,
-        "stdDev": 2.0736882729079196
+        "prevClose": 183.3,
+        "stdDev": 2.063441189376374
     },
     "XLF": {
-        "prevClose": 57.16,
-        "stdDev": 1.0131296424953753
+        "prevClose": 56.87,
+        "stdDev": 1.0079242685712106
     },
     "XLY": {
-        "prevClose": 119.97,
-        "stdDev": 1.7152386504900354
+        "prevClose": 120.29,
+        "stdDev": 1.7196945215938404
     },
     "XLI": {
-        "prevClose": 165.56,
-        "stdDev": 2.2006517567595845
+        "prevClose": 166.95,
+        "stdDev": 2.219027283547092
     },
     "XLP": {
-        "prevClose": 92.68,
-        "stdDev": 0.8910551697444818
+        "prevClose": 91.21,
+        "stdDev": 0.8770381769118282
     },
     "XLE": {
-        "prevClose": 61.67,
-        "stdDev": 1.1133915530783078
+        "prevClose": 62.22,
+        "stdDev": 1.1232591943414882
     },
     "XLU": {
-        "prevClose": 43.73,
-        "stdDev": 0.5286237232390325
+        "prevClose": 43.56,
+        "stdDev": 0.52653571642433
     },
     "GLD": {
-        "prevClose": 334.4,
-        "stdDev": 3.8739365790966156
+        "prevClose": 332.15,
+        "stdDev": 3.84765463031577
     },
     "SLV": {
-        "prevClose": 39.4,
-        "stdDev": 0.8436081125688035
+        "prevClose": 38.8,
+        "stdDev": 0.8307233596208575
     },
     "USO": {
-        "prevClose": 137.77,
-        "stdDev": 3.266370344697407
+        "prevClose": 137.47,
+        "stdDev": 3.258945785080815
     },
     "UNG": {
-        "prevClose": 9.84,
-        "stdDev": 0.30498608584774756
+        "prevClose": 9.52,
+        "stdDev": 0.2950692984166016
     },
     "CPER": {
-        "prevClose": 33.26,
-        "stdDev": 0.6485828011098939
+        "prevClose": 32.98,
+        "stdDev": 0.6430538669735361
     },
     "TLT": {
-        "prevClose": 81.27,
-        "stdDev": 0.7289224315145704
+        "prevClose": 81.51,
+        "stdDev": 0.7281019074225903
     },
     "HYG": {
-        "prevClose": 76.61,
-        "stdDev": 0.5196897789442082
+        "prevClose": 76.62,
+        "stdDev": 0.5169678142044702
     },
     "FXE": {
-        "prevClose": 100.98,
-        "stdDev": 0.5608947967056525
+        "prevClose": 100.51,
+        "stdDev": 0.5582685050342204
     },
     "FXY": {
         "prevClose": 57.44,
-        "stdDev": 0.36437203419268427
+        "stdDev": 0.364335446339103
     }
 }
